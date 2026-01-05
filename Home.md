@@ -6,7 +6,7 @@ They also are an ingredient to unlocking custom building materials used in the T
 
 # Topics
 * [New Buildings](https://github.com/armele/mctradepost-retro/wiki/_newbuildings)
-* [New Modules](https://github.com/armele/mctradepost-retro/wiki/_newmodules)
+* [New Jobs](https://github.com/armele/mctradepost-retro/wiki/_newjobs)
 
 # Support
 Discord: https://discord.gg/VasMWuuPxt
