@@ -8,5 +8,9 @@ They also are an ingredient to unlocking custom building materials used in the T
 * [New Buildings](https://github.com/armele/mctradepost-retro/wiki/_newbuildings)
 * [New Jobs](https://github.com/armele/mctradepost-retro/wiki/_newjobs)
 
+# Other Features
+## Research
+This mod introduces the "Economics" line of research. Explore it to unlock Trade Post custom buildings and their capabilities.
+
 # Support
 Discord: https://discord.gg/VasMWuuPxt
