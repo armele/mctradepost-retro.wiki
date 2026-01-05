@@ -5,8 +5,8 @@ Trade Post introduces an economic system which allows the selling of excess item
 They also are an ingredient to unlocking custom building materials used in the Trade Post building style at levels 3 through 5. 
 
 # Topics
-* [New Buildings](https://github.com/armele/mctradepost-retro/wiki/_newbuildings)
-* [New Jobs](https://github.com/armele/mctradepost-retro/wiki/_newjobs)
+* [New Buildings](https://github.com/armele/mctradepost-retro/wiki/New-Buildings)
+* [New Jobs](https://github.com/armele/mctradepost-retro/wiki/New-Jobs)
 
 # Other Features
 ## Research
