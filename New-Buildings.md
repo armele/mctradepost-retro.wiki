@@ -14,6 +14,7 @@ Deliveries can be slow!  You may want to start them out with some food so they d
 
 # Resort
 A resort attracts your citizens who are feeling overworked. Guest Services will tend to vacationing citizens, who can relax and repair their adverse stat, and generate some Trade Coins (‡) for the colony while taking a break from work.
+Citizens who have been worked too hard (low Adverse skill) will occasionally go on vacation, where their Adverse skill is repaired, and some income for the colony is generated.
 
 # Recycling Center
 The recycling center can help you break down your old building materials and other equipment into their raw components so they can be reused. Up to two recycling processes per building level can be in progress at once, and a skilled Recycling Engineer can speed up the process. Success of recycling depends on a variety of factors, including the building level, the level of damage something has taken (if damageable) and the primary skill of the recycling engineer handling the work.
