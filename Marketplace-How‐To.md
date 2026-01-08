@@ -1,21 +1,61 @@
 # Tutorial
 The marketplace is the cornerstone of the Trade Post mod. After building your marketplace you'll see a box with a sign on it - "Inventory Management". To tell the shopkeeper what to sell, put an item or items into this box.  The shopkeeper will analyze it, and add it to their list of things that can be sold as souvenirs.
 
-<img width="282" height="286" alt="image" src="https://github.com/user-attachments/assets/9fb06761-62a1-4343-bcf2-5c907651ccb2" />
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/9fb06761-62a1-4343-bcf2-5c907651ccb2">
+    <img
+      width="282"
+      height="286"
+      alt="Marketplace inventory management box"
+      src="https://github.com/user-attachments/assets/9fb06761-62a1-4343-bcf2-5c907651ccb2"
+    />
+  </a><br/>
+  <em>Click image to enlarge</em>
+</p>
 
 If the items have a market value, they'll show up in the Sellables tab. From here you can turn on or off whether a given item can be sold.
 
-<img width="153" height="173" alt="image" src="https://github.com/user-attachments/assets/ef0f51ff-0a47-4c6b-a33f-4e74d9ec463a" />
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/ef0f51ff-0a47-4c6b-a33f-4e74d9ec463a">
+    <img
+      width="153"
+      height="173"
+      alt="Marketplace sellables tab"
+      src="https://github.com/user-attachments/assets/ef0f51ff-0a47-4c6b-a33f-4e74d9ec463a"
+    />
+  </a><br/>
+  <em>Click image to enlarge</em>
+</p>
 
 As visitors start coming to the marketplace and making purchases your current balance will increase. 
 
-<img width="152" height="174" alt="image" src="https://github.com/user-attachments/assets/15330296-d4cb-4402-b0ba-04edf89457ba" />
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/15330296-d4cb-4402-b0ba-04edf89457ba">
+    <img
+      width="152"
+      height="174"
+      alt="Marketplace balance display"
+      src="https://github.com/user-attachments/assets/15330296-d4cb-4402-b0ba-04edf89457ba"
+    />
+  </a><br/>
+  <em>Click image to enlarge</em>
+</p>
 
 You can check your balance on the economics tab (1). You can withdraw trade coins using the ‡ button (2).  The conversion rate is at the bottom of the tab (3).
 
 With research you can unlock and advance the Rare Finds tab, where your shopkeeper offers you deals they have discovered.
 
-<img width="154" height="174" alt="image" src="https://github.com/user-attachments/assets/efe072de-a2b1-4bd5-956b-4104c53e316d" />
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/efe072de-a2b1-4bd5-956b-4104c53e316d">
+    <img
+      width="154"
+      height="174"
+      alt="Marketplace rare finds tab"
+      src="https://github.com/user-attachments/assets/efe072de-a2b1-4bd5-956b-4104c53e316d"
+    />
+  </a><br/>
+  <em>Click image to enlarge</em>
+</p>
 
 # Schematic Details
 If you are creating your own Marketplace schematic, here is what you need to know:
