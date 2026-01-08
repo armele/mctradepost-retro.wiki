@@ -1,0 +1,17 @@
+The marketplace is the cornerstone of the Trade Post mod. After building your marketplace you'll see a box with a sign on it - "Inventory Management". To tell the shopkeeper what to sell, put an item or items into this box.  The shopkeeper will analyze it, and add it to their list of things that can be sold as souvenirs.
+
+<img width="1129" height="1146" alt="image" src="https://github.com/user-attachments/assets/9fb06761-62a1-4343-bcf2-5c907651ccb2" />
+
+If the items have a market value, they'll show up in the Sellables tab. From here you can turn on or off whether a given item can be sold.
+
+<img width="613" height="695" alt="image" src="https://github.com/user-attachments/assets/ef0f51ff-0a47-4c6b-a33f-4e74d9ec463a" />
+
+As visitors start coming to the marketplace and making purchases your current balance will increase. 
+
+<img width="209" height="71" alt="image" src="https://github.com/user-attachments/assets/5606bbd9-2651-47c2-8a55-e8cb0447b5ca" />
+
+You can check your balance on the economics tab (1). You can withdraw trade coins using the ‡ button (2).  The conversion rate is at the bottom of the tab (3).
+
+With research you can unlock and advance the Rare Finds tab, where your shopkeeper offers you deals they have discovered.
+
+<img width="45" height="28" alt="image" src="https://github.com/user-attachments/assets/d9126e5e-5b29-4c8e-9b98-6b8ad9d0ded6" />
