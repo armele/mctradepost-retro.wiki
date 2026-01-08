@@ -1,3 +1,4 @@
+# Tutorial
 The marketplace is the cornerstone of the Trade Post mod. After building your marketplace you'll see a box with a sign on it - "Inventory Management". To tell the shopkeeper what to sell, put an item or items into this box.  The shopkeeper will analyze it, and add it to their list of things that can be sold as souvenirs.
 
 <img width="1129" height="1146" alt="image" src="https://github.com/user-attachments/assets/9fb06761-62a1-4343-bcf2-5c907651ccb2" />
@@ -15,3 +16,8 @@ You can check your balance on the economics tab (1). You can withdraw trade coin
 With research you can unlock and advance the Rare Finds tab, where your shopkeeper offers you deals they have discovered.
 
 <img width="615" height="698" alt="image" src="https://github.com/user-attachments/assets/efe072de-a2b1-4bd5-956b-4104c53e316d" />
+
+# Schematic Details
+If you are creating your own Marketplace schematic, here is what you need to know:
+* One container needs to be tagged with the "inventory" tag.
+* Two positions containing item frames should be tagged with the "display_shelf" tag for each level of the marketplace (so 2 at level 1, up to 10 for the level 5 building).
