@@ -4,8 +4,8 @@ The marketplace is the cornerstone of the Trade Post mod. After building your ma
 <p align="center">
   <a target="_blank" rel="noopener noreferrer" href="https://github.com/user-attachments/assets/9fb06761-62a1-4343-bcf2-5c907651ccb2">
     <img
-      width="282"
-      height="286"
+      width="276"
+      height="382"
       alt="Marketplace inventory management box"
       src="https://github.com/user-attachments/assets/9fb06761-62a1-4343-bcf2-5c907651ccb2"
     />
@@ -18,8 +18,8 @@ If the items have a market value, they'll show up in the Sellables tab. From her
 <p align="center">
   <a target="_blank" rel="noopener noreferrer" href="https://github.com/user-attachments/assets/ef0f51ff-0a47-4c6b-a33f-4e74d9ec463a">
     <img
-      width="153"
-      height="173"
+      width="204"
+      height="232"
       alt="Marketplace sellables tab"
       src="https://github.com/user-attachments/assets/ef0f51ff-0a47-4c6b-a33f-4e74d9ec463a"
     />
@@ -32,8 +32,8 @@ As visitors start coming to the marketplace and making purchases your current ba
 <p align="center">
   <a target="_blank" rel="noopener noreferrer" href="https://github.com/user-attachments/assets/15330296-d4cb-4402-b0ba-04edf89457ba">
     <img
-      width="152"
-      height="174"
+      width="202"
+      height="232"
       alt="Marketplace balance display"
       src="https://github.com/user-attachments/assets/15330296-d4cb-4402-b0ba-04edf89457ba"
     />
@@ -48,8 +48,8 @@ With research you can unlock and advance the Rare Finds tab, where your shopkeep
 <p align="center">
   <a target="_blank" rel="noopener noreferrer" href="https://github.com/user-attachments/assets/efe072de-a2b1-4bd5-956b-4104c53e316d">
     <img
-      width="154"
-      height="174"
+      width="205"
+      height="233"
       alt="Marketplace rare finds tab"
       src="https://github.com/user-attachments/assets/efe072de-a2b1-4bd5-956b-4104c53e316d"
     />
