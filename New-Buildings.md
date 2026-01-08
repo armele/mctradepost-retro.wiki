@@ -4,6 +4,7 @@ Gives you a place for a Shopkeeper to work. They can make just about anything (c
 With research you can open up the Rare Finds tab, and your Shopkeeper will offer you deals for purchase with Trade Coins (‡).
 
 A Marketplace is required for the [Wishing Well](https://github.com/armele/mctradepost-retro/wiki/Wishing-Well) to work.
+
 [Marketplace How-To](https://github.com/armele/mctradepost-retro/wiki/Marketplace-How%E2%80%90To)
 
 # Outpost
@@ -12,6 +13,8 @@ Having trouble finding all the biomes you need to grow MineColonies crops? Intro
 Your Scout will try to keep your outpost running by ordering everything needed there by train - food, building supplies, etc.
 
 Deliveries can be slow!  You may want to start them out with some food so they don't have to make the arduous trek back to the colony center for their meals. Likewise, builds can take a while, especially with outposts that are a long distance from the colony center. You may need to help them out with supplies, and set sensible minimum stack requirements on necessary tools.
+
+[Outpost How-To](https://github.com/armele/mctradepost-retro/wiki/Outpost-How%E2%80%90To)
 
 # Resort
 A resort attracts your citizens who are feeling overworked. Guest Services will tend to vacationing citizens, who can relax and repair their adverse stat, and generate some Trade Coins (‡) for the colony while taking a break from work.
