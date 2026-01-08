@@ -2,7 +2,7 @@
 The marketplace is the cornerstone of the Trade Post mod. After building your marketplace you'll see a box with a sign on it - "Inventory Management". To tell the shopkeeper what to sell, put an item or items into this box.  The shopkeeper will analyze it, and add it to their list of things that can be sold as souvenirs.
 
 <p align="center">
-  <a target="_detail" href="https://github.com/user-attachments/assets/9fb06761-62a1-4343-bcf2-5c907651ccb2">
+  <a target="_blank" rel="noopener noreferrer" href="https://github.com/user-attachments/assets/9fb06761-62a1-4343-bcf2-5c907651ccb2">
     <img
       width="282"
       height="286"
@@ -16,7 +16,7 @@ The marketplace is the cornerstone of the Trade Post mod. After building your ma
 If the items have a market value, they'll show up in the Sellables tab. From here you can turn on or off whether a given item can be sold.
 
 <p align="center">
-  <a target="_detail" href="https://github.com/user-attachments/assets/ef0f51ff-0a47-4c6b-a33f-4e74d9ec463a">
+  <a target="_blank" rel="noopener noreferrer" href="https://github.com/user-attachments/assets/ef0f51ff-0a47-4c6b-a33f-4e74d9ec463a">
     <img
       width="153"
       height="173"
@@ -30,7 +30,7 @@ If the items have a market value, they'll show up in the Sellables tab. From her
 As visitors start coming to the marketplace and making purchases your current balance will increase. 
 
 <p align="center">
-  <a target="_detail" href="https://github.com/user-attachments/assets/15330296-d4cb-4402-b0ba-04edf89457ba">
+  <a target="_blank" rel="noopener noreferrer" href="https://github.com/user-attachments/assets/15330296-d4cb-4402-b0ba-04edf89457ba">
     <img
       width="152"
       height="174"
@@ -46,7 +46,7 @@ You can check your balance on the economics tab (1). You can withdraw trade coin
 With research you can unlock and advance the Rare Finds tab, where your shopkeeper offers you deals they have discovered.
 
 <p align="center">
-  <a target="_detail" href="https://github.com/user-attachments/assets/efe072de-a2b1-4bd5-956b-4104c53e316d">
+  <a target="_blank" rel="noopener noreferrer" href="https://github.com/user-attachments/assets/efe072de-a2b1-4bd5-956b-4104c53e316d">
     <img
       width="154"
       height="174"
