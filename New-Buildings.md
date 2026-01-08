@@ -3,7 +3,7 @@ Gives you a place for a Shopkeeper to work. They can make just about anything (c
 
 With research you can open up the Rare Finds tab, and your Shopkeeper will offer you deals for purchase with Trade Coins (‡).
 
-A Marketplace is required for the [Wishing Well](https://github.com/armele/mctradepost-retro/wiki/_wishingwell) to work.
+A Marketplace is required for the [Wishing Well](https://github.com/armele/mctradepost-retro/wiki/Wishing-Well) to work.
 [Marketplace How-To](https://github.com/armele/mctradepost-retro/wiki/Marketplace-How%E2%80%90To)
 
 # Outpost
