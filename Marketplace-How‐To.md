@@ -4,7 +4,7 @@ The marketplace is the cornerstone of the Trade Post mod. After building your ma
 <p align="center">
   <a target="_blank" rel="noopener noreferrer" href="https://github.com/user-attachments/assets/9fb06761-62a1-4343-bcf2-5c907651ccb2">
     <img
-      width="276"
+      width="376"
       height="382"
       alt="Marketplace inventory management box"
       src="https://github.com/user-attachments/assets/9fb06761-62a1-4343-bcf2-5c907651ccb2"
