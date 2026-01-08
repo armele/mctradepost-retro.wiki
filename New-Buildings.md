@@ -4,6 +4,7 @@ Gives you a place for a Shopkeeper to work. They can make just about anything (c
 With research you can open up the Rare Finds tab, and your Shopkeeper will offer you deals for purchase with Trade Coins (‡).
 
 A Marketplace is required for the [Wishing Well](https://github.com/armele/mctradepost-retro/wiki/_wishingwell) to work.
+[Marketplace How-To](https://github.com/armele/mctradepost-retro/wiki/Marketplace-How--To)
 
 # Outpost
 Having trouble finding all the biomes you need to grow MineColonies crops? Introducing the Outpost - use an Outpost Claim Marker to stake a claim up to 800 blocks from your colony center and establish outpost connected by rail to your Train Station. (You can't use your outpost without first having a train station.)
