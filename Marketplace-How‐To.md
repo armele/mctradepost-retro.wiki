@@ -8,10 +8,10 @@ If the items have a market value, they'll show up in the Sellables tab. From her
 
 As visitors start coming to the marketplace and making purchases your current balance will increase. 
 
-<img width="209" height="71" alt="image" src="https://github.com/user-attachments/assets/5606bbd9-2651-47c2-8a55-e8cb0447b5ca" />
+<img width="607" height="696" alt="image" src="https://github.com/user-attachments/assets/15330296-d4cb-4402-b0ba-04edf89457ba" />
 
 You can check your balance on the economics tab (1). You can withdraw trade coins using the ‡ button (2).  The conversion rate is at the bottom of the tab (3).
 
 With research you can unlock and advance the Rare Finds tab, where your shopkeeper offers you deals they have discovered.
 
-<img width="45" height="28" alt="image" src="https://github.com/user-attachments/assets/d9126e5e-5b29-4c8e-9b98-6b8ad9d0ded6" />
+<img width="615" height="698" alt="image" src="https://github.com/user-attachments/assets/efe072de-a2b1-4bd5-956b-4104c53e316d" />
