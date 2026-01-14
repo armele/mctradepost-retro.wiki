@@ -12,6 +12,8 @@ To make an Outpost Claim create an Outpost Claim Marker.  Find the location wher
 
 Then take that set outpost claim marker and throw it into a wishing well along with a Diamond Trade Coin. This will claim the territory around the point set with the marker as part of your colony. You can now build the Outpost building in that area, and connect it by rail to your train station.
 
+There are restrictions on placement - the Outpost Claim must be within 800 blocks of your main colony center (usually the Town Hall hut block), and the Outpost itself must be placed within 16 blocks of the Claim Marker (and entirely within the claimed chunks, as usual).
+
 ## Other Considerations
 The walk out to the Outpost to build it can be a treacherous one. Your builder may need an escort. Once there, you might consider assigning them to a builder's hut at the location, if available.
 
