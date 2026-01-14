@@ -9,5 +9,25 @@ If you are introducing the Trade Post mod to an existing colony, be aware that w
 
 Note that this building was introduced before the "IDLE" worker logic in the core mod; while thematically similar, they are actually unrelated.
 
+# Data Pack Capabilities
+The remedies for burnout are defined by files that can be datapacked. 
+**Location**: data\mctradepost\burnout
+**File Name**: Should match stat to be repaired (for example "dexterity.json" to define the remedy items to repair dexterity).
+File Definition:
+`{`
+  `"remedy": [`
+    `{`
+      `"id": "mctradepost:bar_nuts",`
+      `"count": 1`
+    `},`
+    `{`
+      `"id": "mctradepost:cold_brew",`
+      `"count": 1`
+    `}`
+  `]`
+  `, "message": "I am a bit clumsy!"`
+`}`
+
+
 # Schematic Guidance
 This building needs 2 or 3 seating positions tagged with the "relaxation_station" tag.
