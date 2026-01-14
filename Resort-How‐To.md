@@ -14,19 +14,19 @@ The remedies for burnout are defined by files that can be datapacked.
 **Location**: data\mctradepost\burnout
 **File Name**: Should match stat to be repaired (for example "dexterity.json" to define the remedy items to repair dexterity).
 File Definition:
-`{`
-  `"remedy": [`
-    `{`
-      `"id": "mctradepost:bar_nuts",`
-      `"count": 1`
-    `},`
-    `{`
-      `"id": "mctradepost:cold_brew",`
-      `"count": 1`
-    `}`
-  `]`
-  `, "message": "I am a bit clumsy!"`
-`}`
+`{
+  "remedy": [
+    {
+      "id": "mctradepost:bar_nuts",
+      "count": 1
+    },
+    {
+      "id": "mctradepost:cold_brew",
+      "count": 1
+    }
+  ]
+  , "message": "I am a bit clumsy!"
+}`
 
 
 # Schematic Guidance
