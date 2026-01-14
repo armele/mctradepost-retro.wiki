@@ -22,14 +22,14 @@ As the building level increases more items can be recycled at once.
 The progress of the recycling is available on the "Recycling Progress" tab of the building.
 
 You can have couriers bring stuff from the warehouse to be recycled by requesting it from the "Recyclables" tab.
-<img width="621" height="713" alt="image" src="https://github.com/user-attachments/assets/ccd2fed5-a502-40ee-8d61-186549b2af8d" />
+
 <p align="center">
   <a target="_blank" rel="noopener noreferrer" href="https://github.com/user-attachments/assets/ccd2fed5-a502-40ee-8d61-186549b2af8d">
     <img
       width="207"
       height="238"
       alt="Recycling Input"
-      src="https://github.com/user-attachments/assets/9fb06761-62a1-4343-bcf2-5c907651ccb2"
+      src="https://github.com/user-attachments/assets/ccd2fed5-a502-40ee-8d61-186549b2af8d"
     />
   </a><br/>
   <em>Click image to enlarge</em>
