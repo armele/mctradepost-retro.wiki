@@ -17,9 +17,21 @@ To use the recycling center, just put the items you want recycled into the input
 
 There is also research available that can teach them how to strip enchantments from items and save them to enchanted books.
 
-As the building level increases more items can be recycled at once.
+As the building level increases more items can be recycled at once, and as the engineer's skill increase they can get more of the original material back from the recycled item. A damaged item will of course give back less material than it's undamaged counterpart.
 
-The progress of the recycling is available on the "Recycling Progress" tab of the building.
+The progress of the recycling (and what will be produced) is available on the "Recycling Progress" tab of the building.
+
+<p align="center">
+  <a target="_blank" rel="noopener noreferrer" href="https://github.com/user-attachments/assets/9075342d-aa93-4837-8584-f1a78e71fe60">
+    <img
+      width="207"
+      height="232"
+      alt="Recycling Input"
+      src="https://github.com/user-attachments/assets/9075342d-aa93-4837-8584-f1a78e71fe60"
+    />
+  </a><br/>
+  <em>Click image to enlarge</em>
+</p>
 
 You can have couriers bring stuff from the warehouse to be recycled by requesting it from the "Recyclables" tab.
 
