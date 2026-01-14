@@ -11,9 +11,9 @@ Note that this building was introduced before the "IDLE" worker logic in the cor
 
 # Data Pack Capabilities
 The remedies for burnout are defined by files that can be datapacked. 
-**Location**: data\mctradepost\burnout
-**File Name**: Should match stat to be repaired (for example "dexterity.json" to define the remedy items to repair dexterity).
-File Definition:
+* **Location**: data\mctradepost\burnout
+* **File Name**: Should match stat to be repaired (for example "dexterity.json" to define the remedy items to repair dexterity).
+* **File Definition**:
 `{
   "remedy": [
     {
