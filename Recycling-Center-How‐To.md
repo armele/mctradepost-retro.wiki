@@ -63,3 +63,7 @@ Example:
 `
 
 # Schematic Guidance
+The recycling building needs the following tags:
+* One **container **with the "output_container" tag.
+* One **container** with the "input_container" tag.
+* One or more locations with the "grinder" tag (this is used to animate the recycling engineer through the recycling process, and should correspond to the "working parts" of the recycling center).
