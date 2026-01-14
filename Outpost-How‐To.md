@@ -12,5 +12,12 @@ To make an Outpost Claim create an Outpost Claim Marker.  Find the location wher
 
 Then take that set outpost claim marker and throw it into a wishing well along with a Diamond Trade Coin. This will claim the territory around the point set with the marker as part of your colony. You can now build the Outpost building in that area, and connect it by rail to your train station.
 
+## Other Considerations
+The walk out to the Outpost to build it can be a treacherous one. Your builder may need an escort. Once there, you might consider assigning them to a builder's hut at the location, if available.
+
+Most supplies can be delivered by train, including food. The scout tries to keep people well fed so they don't try to wander back to the main colony dining hall. There's no hospital out there, though, and other reasons might inspire your outpost residents to head back to the main colony. It's a dangerous assignment.
+
+Unruly children can choose to make the long trek out to the Outpost to visit. (Note: There is a pull request pending with the core MineColonies mod to prevent this, but it is not currently approved, and may never be.)
+
 # Schematic Guidance
 The Outpost is not terribly useful without a Farmer child building since the primary intent is access to crops in other biomes. The recommendation is to include one farm, one builder and two guard towers.
