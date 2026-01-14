@@ -1,7 +1,9 @@
 # Tutorial
 The recycling center can be used to break items down into their components so they can be re-used for other purposes. It is especially helpful for Domum blocks that can accumulate as your village progresses in level.
 
-To use the recycling center, just put the items you want recycled into the input box. The Recycling Engineer will process them - reporting back if the item cannot be recycled.  Up to two recycling processes per building level can be in progress at once, and a skilled Recycling Engineer can speed up the process. Success of recycling (including whether or not something can be recycled, and how much material can be recovered if so) depends on a variety of factors, including the building level, the level of damage something has taken (if damageable) and the primary skill of the recycling engineer handling the work. 
+To use the recycling center, just put the items you want recycled into the input box. The Recycling Engineer will process them - reporting back if the item cannot be recycled.  Up to two recycling processes per building level can be in progress at once, and a skilled Recycling Engineer can speed up the process. 
+
+Success of recycling (including whether or not something can be recycled, and how much material can be recovered if so) depends on a variety of factors, including the building level, the level of damage something has taken (if damageable) and the primary skill of the recycling engineer handling the work. 
 
 <p align="center">
   <a target="_blank" rel="noopener noreferrer" href="https://github.com/user-attachments/assets/c0ad4cdb-5ec1-4cff-9d5d-6d67849e1276">
