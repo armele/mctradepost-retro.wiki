@@ -18,7 +18,7 @@ Deliveries can be slow!  You may want to start them out with some food so they d
 
 # Resort
 A resort attracts your citizens who are feeling overworked. Guest Services will tend to vacationing citizens, who can relax and repair their adverse stat, and generate some Trade Coins (‡) for the colony while taking a break from work.
-Citizens who have been worked too hard (low Adverse skill) will occasionally go on vacation, where their Adverse skill is repaired, and some income for the colony is generated.
+Citizens who have been worked too hard will occasionally go on vacation to relax, and generating some (‡) income for the colony.
 
 [Resort How-To](https://github.com/armele/mctradepost-retro/wiki/Resort-How%E2%80%90To)
 
