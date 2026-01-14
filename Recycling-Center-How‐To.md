@@ -4,12 +4,12 @@ The recycling center can be used to break items down into their components so th
 To use the recycling center, just put the items you want recycled into the input box. The Recycling Engineer will process them - reporting back if the item cannot be recycled.  As the engineer grows in skill, their chance of recycling items increases.
 
 <p align="center">
-  <a target="_blank" rel="noopener noreferrer" href="https://github.com/user-attachments/assets/9fb06761-62a1-4343-bcf2-5c907651ccb2">
+  <a target="_blank" rel="noopener noreferrer" href="https://github.com/user-attachments/assets/c0ad4cdb-5ec1-4cff-9d5d-6d67849e1276">
     <img
-      width="264"
-      height="304"
+      width="286"
+      height="306"
       alt="Recycling Input"
-      src="https://github.com/user-attachments/assets/9fb06761-62a1-4343-bcf2-5c907651ccb2"
+      src="https://github.com/user-attachments/assets/c0ad4cdb-5ec1-4cff-9d5d-6d67849e1276"
     />
   </a><br/>
   <em>Click image to enlarge</em>
@@ -24,12 +24,12 @@ The progress of the recycling is available on the "Recycling Progress" tab of th
 You can have couriers bring stuff from the warehouse to be recycled by requesting it from the "Recyclables" tab.
 
 <p align="center">
-  <a target="_blank" rel="noopener noreferrer" href="https://github.com/user-attachments/assets/c0ad4cdb-5ec1-4cff-9d5d-6d67849e1276">
+  <a target="_blank" rel="noopener noreferrer" href="https://github.com/user-attachments/assets/c0a0c2a7-cee6-45a3-b3d3-e09342a19038">
     <img
       width="286"
       height="306"
       alt="Recycling Input"
-      src="https://github.com/user-attachments/assets/c0ad4cdb-5ec1-4cff-9d5d-6d67849e1276"
+      src="https://github.com/user-attachments/assets/c0a0c2a7-cee6-45a3-b3d3-e09342a19038"
     />
   </a><br/>
   <em>Click image to enlarge</em>
