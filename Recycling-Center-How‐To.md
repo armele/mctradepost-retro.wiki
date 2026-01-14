@@ -24,12 +24,12 @@ The progress of the recycling is available on the "Recycling Progress" tab of th
 You can have couriers bring stuff from the warehouse to be recycled by requesting it from the "Recyclables" tab.
 
 <p align="center">
-  <a target="_blank" rel="noopener noreferrer" href="https://github.com/user-attachments/assets/ccd2fed5-a502-40ee-8d61-186549b2af8d">
+  <a target="_blank" rel="noopener noreferrer" href="https://github.com/user-attachments/assets/c0ad4cdb-5ec1-4cff-9d5d-6d67849e1276">
     <img
-      width="207"
-      height="238"
+      width="286"
+      height="306"
       alt="Recycling Input"
-      src="https://github.com/user-attachments/assets/ccd2fed5-a502-40ee-8d61-186549b2af8d"
+      src="https://github.com/user-attachments/assets/c0ad4cdb-5ec1-4cff-9d5d-6d67849e1276"
     />
   </a><br/>
   <em>Click image to enlarge</em>
