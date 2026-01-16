@@ -15,7 +15,7 @@ Then take that set outpost claim marker and throw it into a wishing well along w
 There are restrictions on placement - the Outpost Claim must be within 800 blocks of your main colony center (usually the Town Hall hut block), and the Outpost itself must be placed within 16 blocks of the Claim Marker (and entirely within the claimed chunks, as usual).
 
 ## Other Considerations
-The walk out to the Outpost to build it can be a treacherous one. Your builder may need an escort. Once there, you might consider assigning them to a builder's hut at the location, if available.
+The walk out to the Outpost to build it can be a treacherous one. Your builder may need an escort. Once there, you might consider assigning them to a builder's hut at the location as soon as it is available. The more trips made on foot between the main colony and the outpost, the more likely something nis to go wrong, so you might consider helping with the clearing, and using the builder's hammer generously to aid the initial build until you can have a builder assigned at the outpost.
 
 Most supplies can be delivered by train, including food. The scout tries to keep people well fed so they don't try to wander back to the main colony dining hall. There's no hospital out there, though, and other reasons might inspire your outpost residents to head back to the main colony. It's a dangerous assignment.
 
