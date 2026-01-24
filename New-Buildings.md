@@ -34,6 +34,8 @@ This building facilitates inter-colony trade. Your station master will check to 
 
 Train stations also increase the number of visitors to your colony, which means more shopping at the marketplace!
 
+[Station How-To](https://github.com/armele/mctradepost-retro/wiki/Station-How%E2%80%90To)
+
 # Pet Shop
 The Pet Shop is where the Animal Trainer raises and trains pets for the colony. These pets can take on useful tasks.
 
