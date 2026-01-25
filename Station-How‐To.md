@@ -41,3 +41,8 @@ In the Exports tab you can choose whether or not to meet another colony's desire
   </a><br/>
   <em>Click image to enlarge</em>
 </p>
+
+# Schematic Details
+If you are creating your own Train Station schematic, here's what you need to know:
+* The station needs to be connected by rail to other colonies (or an outpost) to be effective, so include rail within the schematic, connecting to the edge of the schematic.
+* One rail position needs to be tagged with the "station_start" tag. This will be the originating location of the track connection validations and trade cart shipments.
