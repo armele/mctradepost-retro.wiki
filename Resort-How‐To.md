@@ -30,4 +30,4 @@ The remedies for burnout are defined by files that can be datapacked.
 
 
 # Schematic Guidance
-This building needs 2 or 3 seating positions tagged with the "relaxation_station" tag.
+This building needs 2 or 3 seating positions per level tagged with the "relaxation_station" tag.
