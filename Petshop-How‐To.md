@@ -47,6 +47,6 @@ Pet Shops do not have any special tagging locations, but do require a bit of cle
 The mctradepost:amphibious_scavenge tag indicates what blocks are valid dredger forage targets. Any block with this tag needs a corresponding loot table at mctradepost:pet/amphibious_scavenge/_blockname.json_ which controls what might be found.
 
 ## Feeder
-* The mctradepost:scavenge_fruit tag indicates what "fruit-like" blocks are valid feeder forage targets. Any block with this tag needs a corresponding loot table at mctradepost:pet/vegetation_scavenge/fruit/_blockname.json_ which controls what might be found.
-* The mctradepost:scavenge_leaves tag indicates what "leaf-like" blocks are valid feeder forage targets. Any block with this tag needs a corresponding loot table at mctradepost:pet/vegetation_scavenge/leaves/_blockname.json_ which controls what might be found.
-* The mctradepost:scavenge_groundcover tag indicates what "groundcover-like" blocks are valid feeder forage targets. Any block with this tag needs a corresponding loot table at mctradepost:pet/vegetation_scavenge/groundcover/_blockname.json_ which controls what might be found.
+* The **mctradepost:scavenge_fruit** tag indicates what "fruit-like" blocks are valid feeder forage targets. Any block with this tag needs a corresponding loot table at mctradepost:pet/vegetation_scavenge/fruit/_blockname.json_ which controls what might be found.
+* The **mctradepost:scavenge_leaves** tag indicates what "leaf-like" blocks are valid feeder forage targets. Any block with this tag needs a corresponding loot table at mctradepost:pet/vegetation_scavenge/leaves/_blockname.json_ which controls what might be found.
+* The **mctradepost:scavenge_groundcover** tag indicates what "groundcover-like" blocks are valid feeder forage targets. Any block with this tag needs a corresponding loot table at mctradepost:pet/vegetation_scavenge/groundcover/_blockname.json_ which controls what might be found.
