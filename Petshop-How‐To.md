@@ -2,7 +2,7 @@
 The Animal Trainer works at the pet shop, and can raise and train animals to perform a few basic tasks.
 
 ## Raising an Animal
-The pet shop can support up to two animals per level. The animal trainer will acquire and raise these animals when provided with the right items - and a small fee.  Use the Training Items tab to see what items (and fee) is required.
+The pet shop can support up to two animals per level. The animal trainer will acquire and raise these animals when provided with the right items - and a small fee.  Use the Training Items tab to see what items (and fee) is required.  The fee will be deducted from the marketplace balance.
 
 <p align="center">
   <a target="_blank" rel="noopener noreferrer" href="https://github.com/user-attachments/assets/da49d7be-f2b7-4d40-8b63-6f0550f47681">
