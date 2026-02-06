@@ -61,3 +61,13 @@ With research you can unlock and advance the Rare Finds tab, where your shopkeep
 If you are creating your own Marketplace schematic, here is what you need to know:
 * One container needs to be tagged with the "inventory" tag.
 * Two positions containing item frames should be tagged with the "display_shelf" tag for each level of the marketplace (so 2 at level 1, up to 10 for the level 5 building).
+
+# ModPack Notes
+You can configure a different base currency for trades, if desired. To do this:
+* In the configuration file mctradepost-common.toml, update the [marketplace] section, _tradeCurrency_ setting to the item identifier of your base currency. The default is "mctradepost:mctp_coin" - the lowest level coin that comes with Trade Post.
+* Give the coin the _mctradepost:base_currency_ tag (with a datapack).  By default, the Trade Post coin and the copper coin from Lightman's Currency has this tag.
+* This new currency will be used for trades, pet shop costs and will be what is withdrawn from the marketplace hut.
+* Wishing Well rituals **still use their Trade Post coins**.
+* The Currency Exchange item allows conversion between your new currency and the Trade Post default.
+* The Bartender knows how to make change, if you want to teach them that recipe for automation purposes.
+
