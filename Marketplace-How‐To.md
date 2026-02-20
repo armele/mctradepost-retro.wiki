@@ -71,3 +71,16 @@ You can configure a different base currency for trades, if desired. To do this:
 * The Currency Exchange item allows conversion between your new currency and the Trade Post default.
 * The Bartender knows how to make change, if you want to teach them that recipe for automation purposes.
 
+You can configure the sales value of items sold in the marketplace by including a datapack file **mctradepost:item_values.json**.  In that file you can define the sales value of the items.  Example:
+```
+{
+"replace": false,
+"values": {
+    "minecraft:coal": 1,
+    "minecraft:coal_ore": 1,
+    "minecraft:emerald_ore": 8,
+    "minecraft:gold_ore": 3,
+    "minecraft:iron_ore": 1
+    }
+}
+```
