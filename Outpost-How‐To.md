@@ -22,4 +22,9 @@ Most supplies can be delivered by train, including food. The scout tries to keep
 Unruly children can choose to make the long trek out to the Outpost to visit. (Note: There is a pull request pending with the core MineColonies mod to prevent this, but it is not currently approved, and may never be.)
 
 # Schematic Guidance
-The Outpost is not terribly useful without a Farmer child building since the primary intent is access to crops in other biomes. The recommendation is to include one farm, one builder and two guard towers.
+The Outpost is not terribly useful without a Farmer child building since the primary intent is access to crops in other biomes. The recommendation is to include one farm, one builder and two guard towers as children of the Outpost.
+
+Your outpost worker will live in your outpost - three beds are required (in all levels of the building).
+
+The outpost does not need to contain the farm fields (but remember, the fields must be located in your colony, and the outpost will only claim a one chunk radius, so make sure your building footprint leaves room for them somewhere).
+
