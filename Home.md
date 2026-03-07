@@ -6,17 +6,17 @@ They also are an ingredient to unlocking custom building materials used in the T
 
 # Overview
 * New materials
-  * When using the Trade Post style, buildings at level 3+ require new materials that can only be crafted once you have a marketplace, giving you access to a wishing well.
-  * The Enchanter knows how to make Wishes as well (they can craft these new materials, provided Trade Coins are available).
+** When using the Trade Post style, buildings at level 3+ require new materials that can only be crafted once you have a marketplace, giving you access to a wishing well.
+** The Enchanter knows how to make Wishes as well (they can craft these new materials, provided Trade Coins are available).
 * New buildings
-  * [Marketplace](https://github.com/armele/mctradepost-retro/wiki/New-Buildings#marketplace)
-   * Most of the new Trade Post buildings rely on the presence of a Marketplace, or the income it generates.
-   * The marketplace sells items to visitors in the colony, generating income.
-   * Trade Coins can be withdrawn from the marketplace. These are used for Wishes.
-   * With research, the marketplace can offer "Rare Finds" that you can purchase using your economic balance.
-   * Further research can improve the quality and number of these finds.
-   * Marketplaces can optionally be set to "auto mint" coins when there is a need within the colony (such as paying for imports, or crafting 
-  * [Resort](https://github.com/armele/mctradepost-retro/wiki/New-Buildings#resort)
+** [Marketplace](https://github.com/armele/mctradepost-retro/wiki/New-Buildings#marketplace)
+*** Most of the new Trade Post buildings rely on the presence of a Marketplace, or the income it generates.
+*** The marketplace sells items to visitors in the colony, generating income.
+*** Trade Coins can be withdrawn from the marketplace. These are used for Wishes.
+*** With research, the marketplace can offer "Rare Finds" that you can purchase using your economic balance.
+*** Further research can improve the quality and number of these finds.
+*** Marketplaces can optionally be set to "auto mint" coins when there is a need within the colony (such as paying for imports, or crafting 
+** [Resort](https://github.com/armele/mctradepost-retro/wiki/New-Buildings#resort)
    * Generates more income by providing a place for citizens to vacation.
    * Citizens don't work while they're on vacation, and will require specific items to bring their vacation to a successful conclusion.
    * Citizens are more prone to needing a vacation when their "adverse" skill (the one degraded by the rigors of their job) is low.
