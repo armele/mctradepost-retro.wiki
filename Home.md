@@ -8,7 +8,7 @@ They also are an ingredient to unlocking custom building materials used in the T
 ## New materials
 * When using the Trade Post style, buildings at level 3+ require new materials that can only be crafted once you have a marketplace, giving you access to a wishing well.
 * The Enchanter knows how to make Wishes as well (they can craft these new materials, provided Trade Coins are available).
-## New buildings
+## [New Buildings](https://github.com/armele/mctradepost-retro/wiki/New-Buildings)
 ### [Marketplace](https://github.com/armele/mctradepost-retro/wiki/New-Buildings#marketplace)
   * Most of the new Trade Post buildings rely on the presence of a Marketplace, or the income it generates.
   * The marketplace sells items to visitors in the colony, generating income.
@@ -49,13 +49,9 @@ They also are an ingredient to unlocking custom building materials used in the T
   * A wishing well is formed by surrounding a 2x2 pool of water with Mixed Stone.
   * Wishes are performed by throwing in a Trade Coin into this pool along with a companion item that signifies what Wish is being performed.
   * See the JEI for a list of all supported wishes.
-## New Jobs
+## [New Jobs](https://github.com/armele/mctradepost-retro/wiki/New-Jobs)
   * The Stewmelier takes excess crop products and turns them into a delicious stew that helps supplement your food supply.
   * The Dairyworker is dedicated to milking cows and use that milk to craft dairy-based products on-demand.
-
-# Topics
-* [New Buildings](https://github.com/armele/mctradepost-retro/wiki/New-Buildings)
-* [New Jobs](https://github.com/armele/mctradepost-retro/wiki/New-Jobs)
 
 # Other Features
 ## Research
