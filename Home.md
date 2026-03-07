@@ -10,27 +10,27 @@ They also are an ingredient to unlocking custom building materials used in the T
 * The Enchanter knows how to make Wishes as well (they can craft these new materials, provided Trade Coins are available).
 ## New buildings
 * [Marketplace](https://github.com/armele/mctradepost-retro/wiki/New-Buildings#marketplace)
-** Most of the new Trade Post buildings rely on the presence of a Marketplace, or the income it generates.
-** The marketplace sells items to visitors in the colony, generating income.
-** Trade Coins can be withdrawn from the marketplace. These are used for Wishes.
-** With research, the marketplace can offer "Rare Finds" that you can purchase using your economic balance.
-** Further research can improve the quality and number of these finds.
-** Marketplaces can optionally be set to "auto mint" coins when there is a need within the colony (such as paying for imports, or crafting 
+  * Most of the new Trade Post buildings rely on the presence of a Marketplace, or the income it generates.
+  * The marketplace sells items to visitors in the colony, generating income.
+  * Trade Coins can be withdrawn from the marketplace. These are used for Wishes.
+  * With research, the marketplace can offer "Rare Finds" that you can purchase using your economic balance.
+  * Further research can improve the quality and number of these finds.
+  * Marketplaces can optionally be set to "auto mint" coins when there is a need within the colony (such as paying for imports, or crafting 
 * [Resort](https://github.com/armele/mctradepost-retro/wiki/New-Buildings#resort)
-** Generates more income by providing a place for citizens to vacation.
-** Citizens don't work while they're on vacation, and will require specific items to bring their vacation to a successful conclusion.
-** Citizens are more prone to needing a vacation when their "adverse" skill (the one degraded by the rigors of their job) is low.
-** Vacations will help repair the adverse skill.
+  * Generates more income by providing a place for citizens to vacation.
+  * Citizens don't work while they're on vacation, and will require specific items to bring their vacation to a successful conclusion.
+  * Citizens are more prone to needing a vacation when their "adverse" skill (the one degraded by the rigors of their job) is low.
+  * Vacations will help repair the adverse skill.
 * [Station](https://github.com/armele/mctradepost-retro/wiki/New-Buildings#train-station)
 ** Train stations allow inter-colony trade. You can list what items you want to import, or choose to provide an export to other colonies.
 ** Trade Coins are how trades are paid for. The importer indicates what price they are willing to pay, and the exporter chooses to provide at that price (or not).
 ** Stations also supply Outposts (see below).
 * [Outpost](https://github.com/armele/mctradepost-retro/wiki/New-Buildings#outpost)
-** The outpost is a building that can exist outside the normal contiguous border of your colony. The primary function is to allow access to alternate biomes for crops.
-** The location of the outpost is determined by using an Outpost Marker to set the location, then throwing it in a Wishing Well with the 
-** It contains child buildings, including a builder.  The initial build can be challenging, as it may be a long walk for the builder. Once level 1 is built, the builder should be employed there.
-** The outpost can house three citizens. Logically, this should be the Scout, the Farmer and the Builder that work at the outpost and its contained child buildings.
-** Anything anyone in the outpost needs is supplied via rail - so the outpost must be connected to the station by rail and both the Scout and Station Master jobs must be filled.
+  * The outpost is a building that can exist outside the normal contiguous border of your colony. The primary function is to allow access to alternate biomes for crops.
+  * The location of the outpost is determined by using an Outpost Marker to set the location, then throwing it in a Wishing Well with the 
+  * It contains child buildings, including a builder.  The initial build can be challenging, as it may be a long walk for the builder. Once level 1 is built, the builder should be employed there.
+  * The outpost can house three citizens. Logically, this should be the Scout, the Farmer and the Builder that work at the outpost and its contained child buildings.
+  * Anything anyone in the outpost needs is supplied via rail - so the outpost must be connected to the station by rail and both the Scout and Station Master jobs must be filled.
 * [Pet Shop](https://github.com/armele/mctradepost-retro/wiki/New-Buildings#pet-shop)
    * The Animal Trainer who works at the pet shop can train pets to do a variety of tasks.
    * The specific task of a pet is determined by its Pet Working Location block.
@@ -44,12 +44,12 @@ They also are an ingredient to unlocking custom building materials used in the T
    * The recycling center can break down items into their recipe components
    * The chance of success depends on the Recycling Engineer's skill.
    * With research, the recycling center can strip enchantments from items.
-* Wishes
+## Wishes
   * With a marketplace, "Wishes" become available. There are a variety of these avaialble that do everything from transform materials to feeding or treating your colonists.
   * A wishing well is formed by surrounding a 2x2 pool of water with Mixed Stone.
   * Wishes are performed by throwing in a Trade Coin into this pool along with a companion item that signifies what Wish is being performed.
   * See the JEI for a list of all supported wishes.
-* New Jobs
+## New Jobs
   * The Stewmelier takes excess crop products and turns them into a delicious stew that helps supplement your food supply.
   * The Dairyworker is dedicated to milking cows and use that milk to craft dairy-based products on-demand.
 
