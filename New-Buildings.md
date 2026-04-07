@@ -39,6 +39,6 @@ Train stations also increase the number of visitors to your colony, which means 
 # Pet Shop
 The Pet Shop is where the Animal Trainer raises and trains pets for the colony. These pets can take on useful tasks.
 
-Currently supported pets are a Pet Wolf, Fox, and Axolotl. They can herd animals (using the Trough pet working block), scaveging for mushrooms (using the Mushroom Scavenge Base working block) or dredge shallow water for useful material (using the Dredger pet working location). You can assign the pet to a working location in the Pet Assignment tab of the Pet Shop.
+Currently supported pets are a Pet Wolf, Fox, Axolotl and parrot. They can herd animals (using the Trough pet working block), scavenging for mushrooms (using the Mushroom Scavenge Base working block), dredge shallow water for useful material (using the Dredger pet working location) or forage in the foliage. You can assign the pet to a working location in the Pet Assignment tab of the Pet Shop.
  
 Future releases will increase the number and variety of pets and pet tasks.
