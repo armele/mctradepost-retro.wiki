@@ -10,7 +10,7 @@ There are two custom tabs on the building:
 ## Making A Claim
 To make an Outpost Claim create an Outpost Claim Marker.  Find the location where you'd like your outpost and right-click the claim marker where you'd like to locate it. You will see the outpost marker change to include the Trade Post ‡ symbol, indicating it has saved the location.
 
-Then take that set outpost claim marker and throw it into a wishing well along with a Diamond Trade Coin. This will claim the territory around the point set with the marker as part of your colony. You can now build the Outpost building in that area, and connect it by rail to your train station.
+Then take that set outpost claim marker and throw it into a [wishing well](https://github.com/armele/mctradepost-retro/wiki/Wishing-Well) along with a Diamond Trade Coin. This will claim the territory around the point set with the marker as part of your colony. You can now build the Outpost building in that area, and connect it by rail to your train station.
 
 There are restrictions on placement - the Outpost Claim must be within 800 blocks of your main colony center (usually the Town Hall hut block), and the Outpost itself must be placed within 16 blocks of the Claim Marker (and entirely within the claimed chunks, as usual).
 
