@@ -42,6 +42,11 @@ In the Exports tab you can choose whether or not to meet another colony's desire
   <em>Click image to enlarge</em>
 </p>
 
+# Valid Tracks
+Trade Post Stations can connect over any block recognized as a Trade Post track. This includes blocks in the mctradepost:track block tag, and that tag includes everything in minecraft:rails.
+
+So to add a block as a recognized track, you can give it the mctradepost:track tag.
+
 # Schematic Details
 If you are creating your own Train Station schematic, here's what you need to know:
 * The station needs to be connected by rail to other colonies (or an outpost) to be effective, so include rail within the schematic, connecting to the edge of the schematic.
