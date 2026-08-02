@@ -14,7 +14,7 @@ If requirements are not met, the system safely ejects items back out of the well
 ## Valid Wishing Well Structure
 A wishing well is automatically detected if it matches the following layout:
 * Center (2×2): Water source blocks
-* Surrounding ring (4×4): Mixed Stone blocks
+* Surrounding ring (4×4): Mixed Stone blocks.  ("Mixed Stone" is a specific new building block added by Trade Post.)
 
 ## Supported Ritual Effects
 1. Slay Rituals - Removes entities of a specific type within a radius (or globally). Example: Zombie Purge – Removes nearby zombies 
