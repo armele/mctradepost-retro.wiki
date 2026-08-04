@@ -57,5 +57,8 @@ They also are an ingredient to unlocking custom building materials used in the T
 ## Research
 This mod introduces the "Economics" line of research. Explore it to unlock Trade Post custom buildings and their capabilities.
 
+## Mod Pack Support
+Find more documentation about modpack support at: https://github.com/armele/mctradepost-retro/blob/main/docs/MODPACK_CUSTOMIZATION.md
+
 # Support
 Discord: https://discord.gg/VasMWuuPxt
