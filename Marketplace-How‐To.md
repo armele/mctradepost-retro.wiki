@@ -21,7 +21,7 @@ If the items have a market value, they'll show up in the Sellables tab. From her
       width="204"
       height="232"
       alt="Marketplace sellables tab"
-      src="https://github.com/user-attachments/assets/ef0f51ff-0a47-4c6b-a33f-4e74d9ec463a"
+      src="https://github.com/user-attachments/assets/9d301bec-3862-4635-ad45-73b0cfd4a993"
     />
   </a><br/>
   <em>Click image to enlarge</em>
