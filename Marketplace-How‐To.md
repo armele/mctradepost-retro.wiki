@@ -16,7 +16,7 @@ The marketplace is the cornerstone of the Trade Post mod. After building your ma
 If the items have a market value, they'll show up in the Sellables tab. From here you can turn on or off whether a given item can be sold.
 
 <p align="center">
-  <a target="_blank" rel="noopener noreferrer" href="https://github.com/user-attachments/assets/ef0f51ff-0a47-4c6b-a33f-4e74d9ec463a">
+  <a target="_blank" rel="noopener noreferrer" href="https://github.com/user-attachments/assets/9d301bec-3862-4635-ad45-73b0cfd4a993">
     <img
       width="204"
       height="232"
