@@ -16,6 +16,10 @@ A wishing well is automatically detected if it matches the following layout:
 * Center (2×2): Water source blocks
 * Surrounding ring (4×4): Mixed Stone blocks.  ("Mixed Stone" is a specific new building block added by Trade Post.)
 
+## Example
+[Example video](https://youtu.be/CCMtXFoTr8M)
+Thanks to Ilariona for the video!
+
 ## Supported Ritual Effects
 1. Slay Rituals - Removes entities of a specific type within a radius (or globally). Example: Zombie Purge – Removes nearby zombies 
 2. Summon Rituals - Teleports or gathers entities near the well. Example: Raid Summon – Pulls active MineColonies raiders to the well location. (Currently only raiders can be summoned; this will be expanded for other use cases.)
