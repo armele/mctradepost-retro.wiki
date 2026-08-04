@@ -43,15 +43,29 @@ As visitors start coming to the marketplace and making purchases your current ba
 
 You can check your balance on the economics tab (1). You can withdraw trade coins using the ‡ button (2).  The conversion rate is at the bottom of the tab (3).
 
-With research you can unlock and advance the Rare Finds tab, where your shopkeeper offers you deals they have discovered.
+With research you can unlock and advance the Rare Finds tab, where your shopkeeper offers you deals they have discovered. Further research allows you to sign up for repeated subscriptions of most Rare Finds discoveries.
 
 <p align="center">
-  <a target="_blank" rel="noopener noreferrer" href="https://github.com/user-attachments/assets/efe072de-a2b1-4bd5-956b-4104c53e316d">
+  <a target="_blank" rel="noopener noreferrer" href="https://github.com/user-attachments/assets/7b6db6f3-44f6-4a32-9c97-00415ff367c8">
     <img
       width="205"
       height="233"
       alt="Marketplace rare finds tab"
-      src="https://github.com/user-attachments/assets/efe072de-a2b1-4bd5-956b-4104c53e316d"
+      src="https://github.com/user-attachments/assets/7b6db6f3-44f6-4a32-9c97-00415ff367c8"
+    />
+  </a><br/>
+  <em>Click image to enlarge</em>
+</p>
+
+Research can also unlock the Retained Search screen, where you can invest experience to inspire your shopkeeper to find specific targeted discoveries for the Rare Finds results.
+
+<p align="center">
+  <a target="_blank" rel="noopener noreferrer" href="https://github.com/user-attachments/assets/f8203a7b-130b-4fda-9e00-48a7c9db2056">
+    <img
+      width="205"
+      height="233"
+      alt="Marketplace rare finds tab"
+      src="https://github.com/user-attachments/assets/f8203a7b-130b-4fda-9e00-48a7c9db2056"
     />
   </a><br/>
   <em>Click image to enlarge</em>
