@@ -22,7 +22,7 @@ They also are an ingredient to unlocking custom building materials used in the T
   * Citizens are more prone to needing a vacation when their "adverse" skill (the one degraded by the rigors of their job) is low.
   * Vacations will help repair the adverse skill.
 ### [Station](https://github.com/armele/mctradepost-retro/wiki/New-Buildings#train-station)
-  * Train stations allow inter-colony trade. You can list what items you want to import, or choose to provide an export to other colonies.
+  * Trade stations allow inter-colony trade. You can list what items you want to import, or choose to provide an export to other colonies.
   * Trade Coins are how trades are paid for. The importer indicates what price they are willing to pay, and the exporter chooses to provide at that price (or not).
   * Stations also supply Outposts (see below).
 ### [Outpost](https://github.com/armele/mctradepost-retro/wiki/New-Buildings#outpost)
