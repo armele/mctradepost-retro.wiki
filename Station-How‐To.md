@@ -1,5 +1,5 @@
 # Tutorial
-The Train Station enables you to trade with other colonies, if they also have a Train Station, and your stations are connected by rail.
+The Trade Station enables you to trade with other colonies, if they also have a Train Station, and your stations are connected by rail.
 
 Connected stations (or Outpost) are reflected in your Station Connections tab.
 <p align="center">
@@ -42,12 +42,14 @@ In the Exports tab you can choose whether or not to meet another colony's desire
   <em>Click image to enlarge</em>
 </p>
 
-# Valid Tracks
-Trade Post Stations can connect over any block recognized as a Trade Post track. This includes blocks in the mctradepost:track block tag, and that tag includes everything in minecraft:rails.
+# Valid Trade Routes
+Trade Post Stations can connect over any block recognized as a Trade Post track (rail) or Trade Road (road). Valid rail is defined by blocks in the mctradepost:track block tag, and that tag includes everything in minecraft:rails. Valid road is defined by blocks in the mctradepost:trade_road tag (which by default includes Via Romana roads).
 
-So to add a block as a recognized track, you can give it the mctradepost:track tag.
+So to add a rail block as a recognized track, you can give it the mctradepost:track tag, and to add a block as a valid trade road block give it the mctradepost:trade_road tag.
+
+If your trade route is multi-modal, transitions between road and rail need to use a Trade Interchange, and transitions between water and either road or rail need to use a Trade Dock. Note that the Trade Dock orientation is important - the ledge of the dock must point towards the water.
 
 # Schematic Details
-If you are creating your own Train Station schematic, here's what you need to know:
+If you are creating your own Trade Station schematic, here's what you need to know:
 * The station needs to be connected by rail to other colonies (or an outpost) to be effective, so include rail within the schematic, connecting to the edge of the schematic.
-* One rail position needs to be tagged with the "station_start" tag. This will be the originating location of the track connection validations and trade cart shipments.
+* One rail or road position needs to be tagged with the "station_start" tag. This will be the originating location of the track connection validations and trade cart shipments.
