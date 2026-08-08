@@ -41,4 +41,4 @@ The Pet Shop is where the Animal Trainer raises and trains pets for the colony. 
 
 Pets can herd animals (using the Trough pet working block), scavenge for mushrooms (using the Mushroom Scavenge Base working block), dredge shallow water for useful material (using the Dredger pet working location) or forage in the foliage (using the Feeder working block). You can assign the pet to a working location in the Pet Assignment tab of the Pet Shop.
  
-[Station How-To](https://github.com/armele/mctradepost-retro/wiki/Petshop-How%E2%80%90To)
+[Pet Shop How-To](https://github.com/armele/mctradepost-retro/wiki/Petshop-How%E2%80%90To)
