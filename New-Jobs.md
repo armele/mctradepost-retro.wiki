@@ -38,3 +38,4 @@ The Dairyworker works in your Cowhand's hut, and is dedicated to supplementing t
 # Chef's Kitchen
 ## Stewmelier
 The Stewmelier works in the Chef's Kitchen and takes excess ingredients (configurable in the Perpetual Stew tab) and Seasoning (a wishing-well product) to make a delicious perpetual stew. They will also collect bowls to use, then dish out stew to hungry citizens. They need a cauldron over a campfire as their stew pot.
+As their kitchen levels up you can choose to make heartier stew (with more required ingredients) that satisfies even the pickier colonists that live up the upscaling housing.
