@@ -23,12 +23,7 @@ The Animal Trainer trains pets. Check the Animal Training tab of the hut to see 
 
 ## Pet Working Blocks
 Pet Working Blocks are used to establish the position at which your pets will work. You can rename these blocks in an Anvil to give them more recognizable names when assigning animals to jobs in the Pet Shop (using the Pet Assignment tab).
-* **Trough** - herding pets will herd animals towards a Trough if it is placed in a herding building and the pet is assigned to work at that building.
-* **Mushroom Scavenging Base** - Pets assigned to this working location will forage for mushrooms.  Put it in a place where mushrooms can grow.
-* **Dredger** - Pets assigned to this working location will forage in shallow water for sand, clay, ice and even prismarine shards, depending on what is in an 8-block radius of the dredger.
-* **Feeder** - Can be placed on the ground or hung from something. Pets assigned to this working location will forage nearby vegetation for useful items.
-
-The Dredger and Feeder support specifying a targeted foraging item (unlocked with research) that gives your pets a higher chance of finding the specific thing you want them to focus on.
+For more information see [Assigning Pets to Work Locations](https://github.com/armele/mctradepost-retro/wiki/Petshop-How%E2%80%90To#assigning-pets-to-work-locations).
 
 # Outpost
 ## Scout 
