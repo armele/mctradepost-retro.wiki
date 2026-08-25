@@ -23,6 +23,8 @@ Once you have acquired a pet, you can assign them to their work location.  Work 
 * Dredger: This pet working block should be placed in shallow water (1 or 2 blocks deep). Pets assigned to this location will forage the shallow water within 8 blocks for useful items.  Eligible forage targets are clay, sand, grave, kelp, prismarine, dark prismarine, ice, packed ice and blue ice.
 * Feeder: This pet working block should be hung in a tree canopy or placed amidst ground covering foliage. Pets assigned to this location will search the vegetation for useful items.  When hung, the search area is up to 10 blocks above and 2 blocks below in a 12 block radius.  When on the ground the search area is up to 2 blocks above or below in a 12 block radius. Eligible forage targets are tree leaves, sweetberry bushes, cocoa, vines, pumpkins, melons, grass, sugar can, ferns, bamboo, and cactus. 
 
+The Dredger and Feeder support specifying a targeted foraging item (unlocked with research) that gives your pets a higher chance of finding the specific thing you want them to focus on.
+
 Shortly after placing a pet working block (it can take a minute or two), they will show up in the Pet Assignment tab, where you can assign pets to work at that location. Multiple pets can work at the same location.
 
 <p align="center">
