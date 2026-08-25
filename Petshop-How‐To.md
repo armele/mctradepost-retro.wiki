@@ -2,7 +2,7 @@
 The Animal Trainer works at the pet shop, and can raise and train animals to perform a few basic tasks.
 
 ## Raising an Animal
-The pet shop can support up to two animals per level. The animal trainer will acquire and raise these animals when provided with the right items - and a small fee.  Use the Training Items tab to see what items (and fee) is required.  The fee will be deducted from the marketplace balance.
+The pet shop can support up to two pets per level. The animal trainer will acquire and raise these pets when provided with the right items - and a small fee.  Use the Training Items tab to see what items (and fee) is required.  The fee will be deducted from the marketplace balance.
 
 <p align="center">
   <a target="_blank" rel="noopener noreferrer" href="https://github.com/user-attachments/assets/da49d7be-f2b7-4d40-8b63-6f0550f47681">
@@ -40,6 +40,9 @@ Shortly after placing a pet working block (it can take a minute or two), they wi
 </p>
 
 This tab also allows you to recall the pet to the animal trainer, or to have them retire so that you can clear up room for a different type of pet.
+
+## Procuring Livestock
+The Animal Trainer can (after unlocked with research) also procure livestock for you to populate your farms with. The process is similar to that for acquiring pets, in that you provide the right type of material, and must have an economic balance sufficient to support the acquisition.
 
 # Schematic Details
 Pet Shops do not have any special tagging locations, but do require a bit of clear space around the hut block into which the new pets can be raised.
