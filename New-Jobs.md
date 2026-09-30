@@ -1,13 +1,16 @@
 # Chef's Kitchen
 ## Stewmelier
-Fetches ingredients from the warehouse to make a delicious perpetual stew, which they deliver to your hungriest colonists.
+_New job to base MineColonies hut._
+The Stewmelier works in the Chef's Kitchen and takes excess ingredients (configurable in the Perpetual Stew tab) and Seasoning (a wishing-well product) to make a delicious perpetual stew. They will also collect bowls to use, then dish out stew to hungry citizens. They need a cauldron over a campfire as their stew pot.
+As their kitchen levels up you can choose to make heartier stew (with more required ingredients) that satisfies even the pickier colonists that live up the upscaling housing.
 
 Primary Skill: Creativity (increases the amount of stew generated per ingredient)
 Secondary Skill: Focus (increases movement speed while delivering stew)
 
 # Cowhand's Hut
 ## Dairy Worker
-The dairy worker crafts things made of milk - on demand.
+_New job to base MineColonies hut._
+The Dairyworker works in your Cowhand's hut, and is dedicated to supplementing the herder's best-effort milking with reliable on-demand milk production and the crafting of dairy products to help out the chef.
 
 Primary Skill: Focus (used for recipe improvement, increasing the chance of bonus dairy-product output)
 Secondary Skill: Knowledge (used for crafting speed, reducing the time required to make dairy products)
@@ -64,15 +67,3 @@ Secondary Skill: Focus (no mechanical impact)
 Pet Working Blocks are used to establish the position at which your pets will work. You can rename these blocks in an Anvil to give them more recognizable names when assigning animals to jobs in the Pet Shop (using the Pet Assignment tab).
 For more information see [Assigning Pets to Work Locations](https://github.com/armele/mctradepost-retro/wiki/Petshop-How%E2%80%90To#assigning-pets-to-work-locations).
 
-# Outpost
-## Scout 
-The Scout can build Outpost buildings, and handles ordering and distributing needed items that are provided by your Train Station.
-
-# Cowhand
-## Dairyworker
-The Dairyworker works in your Cowhand's hut, and is dedicated to supplementing the herder's best-effort milking with reliable on-demand milk production and the crafting of dairy products to help out the chef.
-
-# Chef's Kitchen
-## Stewmelier
-The Stewmelier works in the Chef's Kitchen and takes excess ingredients (configurable in the Perpetual Stew tab) and Seasoning (a wishing-well product) to make a delicious perpetual stew. They will also collect bowls to use, then dish out stew to hungry citizens. They need a cauldron over a campfire as their stew pot.
-As their kitchen levels up you can choose to make heartier stew (with more required ingredients) that satisfies even the pickier colonists that live up the upscaling housing.
