@@ -43,11 +43,13 @@ In the Exports tab you can choose whether or not to meet another colony's desire
 </p>
 
 # Valid Trade Routes
-Trade Post Stations can connect over any block recognized as a Trade Post track (rail) or Trade Road (road). Valid rail is defined by blocks in the mctradepost:track block tag, and that tag includes everything in minecraft:rails. Valid road is defined by blocks in the mctradepost:trade_road tag (which by default includes Via Romana roads).
+Trade Post Stations can connect through any combination of rail, trade road, and navigable water.
+Valid rail blocks are defined by the mctradepost:track block tag, which includes _minecraft:rails_ and Create tracks by default. Valid road blocks are defined by _mctradepost:trade_roads_, which includes Trade Post roads and, when installed, _via_romana:path_block_. Modpack authors can add compatible blocks to these tags.
 
-So to add a rail block as a recognized track, you can give it the mctradepost:track tag, and to add a block as a valid trade road block give it the mctradepost:trade_road tag.
+Use a Trade Interchange wherever a route changes between rail and road. Use a Trade Dock wherever it enters or leaves water. A dock’s ledge must face the water; the water may be beside the dock or one block below it. The land route connects to the opposite side.
+Water routes require the exporting colony to have completed Maritime Trade research. They follow horizontally connected water with unobstructed space above it. Each dock-to-dock water leg is limited by the _maximumWaterRouteDistance _configuration value: 1,000 blocks by default, configurable up to 10,000. This limit applies to the actual navigable path, not merely the straight-line distance.
 
-If your trade route is multi-modal, transitions between road and rail need to use a Trade Interchange, and transitions between water and either road or rail need to use a Trade Dock. Note that the Trade Dock orientation is important - the ledge of the dock must point towards the water.
+Longer water routes can be created by placing intermediate Trade Docks, dividing the journey into multiple water legs. Each leg must remain within the configured limit; an intermediate dock does not need a road or rail connection. Route discovery can consider up to 32 docks, selecting first those lying upon the straight-line corridor to the destination.
 
 # Schematic Details
 If you are creating your own Trade Station schematic, here's what you need to know:
