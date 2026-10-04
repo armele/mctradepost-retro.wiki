@@ -47,9 +47,16 @@ Trade Post Stations can connect through any combination of rail, trade road, and
 Valid rail blocks are defined by the mctradepost:track block tag, which includes _minecraft:rails_ and Create tracks by default. Valid road blocks are defined by _mctradepost:trade_roads_, which includes Trade Post roads and, when installed, _via_romana:path_block_. Modpack authors can add compatible blocks to these tags.
 
 Use a Trade Interchange wherever a route changes between rail and road. Use a Trade Dock wherever it enters or leaves water. A dock’s ledge must face the water; the water may be beside the dock or one block below it. The land route connects to the opposite side.
+
+## Water Routes
 Water routes require the exporting colony to have completed Maritime Trade research. They follow horizontally connected water with unobstructed space above it. Each dock-to-dock water leg is limited by the _maximumWaterRouteDistance _configuration value: 1,000 blocks by default, configurable up to 10,000. This limit applies to the actual navigable path, not merely the straight-line distance.
 
 Longer water routes can be created by placing intermediate Trade Docks, dividing the journey into multiple water legs. Each leg must remain within the configured limit; an intermediate dock does not need a road or rail connection. Route discovery can consider up to 32 docks, selecting first those lying upon the straight-line corridor to the destination.
+
+Water routes are unlocked with the Maritime Trade research.
+
+## Air Routes
+
 
 # Schematic Details
 If you are creating your own Trade Station schematic, here's what you need to know:
