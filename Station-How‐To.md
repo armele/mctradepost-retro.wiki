@@ -56,7 +56,13 @@ Longer water routes can be created by placing intermediate Trade Docks, dividing
 Water routes are unlocked with the Maritime Trade research.
 
 ## Air Routes
+Air routes provide fast, same-dimension trade between colonies without requiring a continuous road, rail, or water connection across the full distance. Both colonies must complete the 3 if by Air research, and each must have a Mooring Bay connected to its Trade Post Station through any valid combination of rail, trade road, and water routes.
 
+Each Mooring Bay must be inside its colony and have an unobstructed 3×3 area extending to the sky. To authorize a flight, use a blank Route Survey on the departure Mooring Bay and then on a Mooring Bay belonging to the destination colony. Install the completed survey in the departure Bay. Surveys are directional, and each Bay can hold up to five; create and install a separate reverse survey if both colonies will send exports.
+
+Air shipments consume Lifting Gas from the departure Mooring Bay. The default cost is 100 units plus one unit for every four blocks of air travel, rounded up. A Gasifier converts furnace fuel or configured gasifying recipes into Lifting Gas and can feed an adjacent Bay or fluid-handling network. Gas may also be moved manually in Buckets of Lifting Gas. A shipment waits at the station when its departure Bay does not contain enough gas.
+
+Once the local connections, survey, fuel, research, ownership, and sky-clearance requirements are satisfied, the air route is preferred over terrestrial alternatives. Airships travel at 10 times the normal shipment speed by default. The long-distance portion is calculated directly between the colonies.
 
 # Schematic Details
 If you are creating your own Trade Station schematic, here's what you need to know:
