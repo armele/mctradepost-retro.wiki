@@ -1,6 +1,6 @@
 This add-on extends the MineColonies mod.  MineColonies, and it's dependencies, are required for Trade Post to function.  The team supporting MineColonies has created a great mod that has provided hours of fun, and inspired these small additions.
  
-Trade Post introduces an economic system which allows the selling of excess items for Trade Coins (‡). These coins are used for a variety of purposes, the most significant of which is inter-colony trade via rail. They can also be used to making wishes at a wishing well, unlocking vacations and resorts at which your colonists can improve stats and get happier, and unlocking a recycling center to turn your warehouse full of old parts into useful materials.
+Trade Post introduces an economic system which allows the selling of excess items for Trade Coins (‡). These coins are used for a variety of purposes, the most significant of which is inter-colony trade. They can also be used to making wishes at a wishing well, unlocking vacations and resorts at which your colonists can improve stats and get happier, and unlocking a recycling center to turn your warehouse full of old parts into useful materials.
 
 They also are an ingredient to unlocking custom building materials used in the Trade Post building style at levels 3 through 5. 
 
@@ -16,12 +16,15 @@ They also are an ingredient to unlocking custom building materials used in the T
   * With research, the marketplace can offer "Rare Finds" that you can purchase using your economic balance.
   * Further research can improve the quality and number of these finds.
   * Marketplaces can optionally be set to "auto mint" coins when there is a need within the colony (such as paying for imports, or crafting 
+### [Pet Shop](https://github.com/armele/mctradepost-retro/wiki/New-Buildings#pet-shop)
+  * Train animals to take on helpful roles around the colony.
+  * Acquire livestock
 ### [Resort](https://github.com/armele/mctradepost-retro/wiki/New-Buildings#resort)
   * Generates more income by providing a place for citizens to vacation.
   * Citizens don't work while they're on vacation, and will require specific items to bring their vacation to a successful conclusion.
   * Citizens are more prone to needing a vacation when their "adverse" skill (the one degraded by the rigors of their job) is low.
   * Vacations will help repair the adverse skill.
-### [Station](https://github.com/armele/mctradepost-retro/wiki/New-Buildings#train-station)
+### [Trade Station](https://github.com/armele/mctradepost-retro/wiki/New-Buildings#trade-station)
   * Trade stations allow inter-colony trade. You can list what items you want to import, or choose to provide an export to other colonies.
   * Trade Coins are how trades are paid for. The importer indicates what price they are willing to pay, and the exporter chooses to provide at that price (or not).
   * Stations also supply Outposts (see below).
@@ -34,11 +37,7 @@ They also are an ingredient to unlocking custom building materials used in the T
 
 ### [Pet Shop](https://github.com/armele/mctradepost-retro/wiki/New-Buildings#pet-shop)
    * The Animal Trainer who works at the pet shop can train pets to do a variety of tasks.
-   * The specific task of a pet is determined by its Pet Working Location block.
-   * The **Trough** tells a pet to herd animals to that location.
-   * The **Mushroom Scavenger Base** has pets search for mushrooms in low-light areas nearby.
-   * The **Feeder** has pets scavenge nearby foliage for useful items.
-   * The **Dredger** has pets scavenge nearby shallow water for useful items.
+   * The specific task of a pet is determined by its Pet Working Location block - see the [How To](https://github.com/armele/mctradepost-retro/wiki/Petshop-How%E2%80%90To) for details.
    * Each pet working block and pet has an inventory. The pets will unload their inventory to their working block as it fills up. The animal trainer will take the contents of the pet working block contents to the warehouse periodically.
    * With research the pet shop can allow you to purchase animals for your husbandry workers.
 ### [Recycling Center](https://github.com/armele/mctradepost-retro/wiki/New-Buildings#recycling-center)
