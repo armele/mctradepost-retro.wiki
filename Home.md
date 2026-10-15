@@ -54,6 +54,15 @@ They also are an ingredient to unlocking custom building materials used in the T
   * The Dairyworker is dedicated to milking cows and use that milk to craft dairy-based products on-demand.
 
 # Other Features
+## Citizen Incentives
+True engagement comes from autonomy, mastery and purpose - but this feature allows you to also use the less powerful financial incentives to inspire your citizens to be more skilled than they otherwise would be.
+
+Open Town Hall by interacting with its hut block; the new tab "Citizen Incentives" appears on the right side of the book. Researching "Incentive Plans" is required to reveal the functionality provided.
+
+After unlocking it, you can search by citizen name or job and choose **Edit**. Each row shows the proposed next-day level, its bonus in green, and always-visible minus/plus buttons on the right. Hover the level to see its normal value and current paid bonus, and set the desired skill level - noting the Tudarii this will cost you each day.
+
+The economic research chain begins beneath Capitalism. Incentive Plans (tier 2) permits 10,000 per cycle; Big Bonuses (tier 3) permits 100,000 per cycle; Golden Handcuffs (tier 4) permits 1,000,000 per cycle; and Golden Parachute (tier 5) permits 100,000,000 per cycle. Each tier requires matching Marketplace and Town Hall levels from 2 through 5.
+
 ## Research
 This mod introduces the "Economics" line of research. Explore it to unlock Trade Post custom buildings and their capabilities.
 
