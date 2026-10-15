@@ -26,11 +26,12 @@ They also are an ingredient to unlocking custom building materials used in the T
   * Trade Coins are how trades are paid for. The importer indicates what price they are willing to pay, and the exporter chooses to provide at that price (or not).
   * Stations also supply Outposts (see below).
 ### [Outpost](https://github.com/armele/mctradepost-retro/wiki/New-Buildings#outpost)
-  * The outpost is a building that can exist outside the normal contiguous border of your colony. The primary function is to allow access to alternate biomes for crops.
-  * The location of the outpost is determined by using an Outpost Marker to set the location, then throwing it in a Wishing Well with the 
+  * The outpost is a building that can exist outside the normal contiguous border of your colony. The primary function is to allow access to alternate biomes for crops. (Note that the separate [Greenhouse Gardener](https://www.curseforge.com/minecraft/mc-mods/greenhouse-gardener-a-minecolonies-add-on) mod may prove a less frustrating method of achieving this.)
+  * The location of the outpost is determined by using an Outpost Marker to set the location, then throwing it in a Wishing Well with a Diamond Trade Coin.
   * It contains child buildings, including a builder.  The initial build can be challenging, as it may be a long walk for the builder. Once level 1 is built, the builder should be employed there.
   * The outpost can house three citizens. Logically, this should be the Scout, the Farmer and the Builder that work at the outpost and its contained child buildings.
-  * Anything anyone in the outpost needs is supplied via rail - so the outpost must be connected to the station by rail and both the Scout and Station Master jobs must be filled.
+  * Anything anyone in the outpost needs is supplied via trade path - so the outpost must be connected to the station by a valid trade path and both the Scout and Station Master jobs must be filled.
+
 ### [Pet Shop](https://github.com/armele/mctradepost-retro/wiki/New-Buildings#pet-shop)
    * The Animal Trainer who works at the pet shop can train pets to do a variety of tasks.
    * The specific task of a pet is determined by its Pet Working Location block.
@@ -38,19 +39,19 @@ They also are an ingredient to unlocking custom building materials used in the T
    * The **Mushroom Scavenger Base** has pets search for mushrooms in low-light areas nearby.
    * The **Feeder** has pets scavenge nearby foliage for useful items.
    * The **Dredger** has pets scavenge nearby shallow water for useful items.
-   * Each pet working block and pet has an inventory. The pets will unload their inventory to their working block as it fills up. The animal trainer will take the contents of the pet working block contents to the warehouse periodicially.
+   * Each pet working block and pet has an inventory. The pets will unload their inventory to their working block as it fills up. The animal trainer will take the contents of the pet working block contents to the warehouse periodically.
    * With research the pet shop can allow you to purchase animals for your husbandry workers.
 ### [Recycling Center](https://github.com/armele/mctradepost-retro/wiki/New-Buildings#recycling-center)
    * The recycling center can break down items into their recipe components
    * The chance of success depends on the Recycling Engineer's skill.
    * With research, the recycling center can strip enchantments from items.
 ## Wishes
-  * With a marketplace, "Wishes" become available. There are a variety of these avaialble that do everything from transform materials to feeding or treating your colonists.
+  * With a marketplace, "Wishes" become available. There are a variety of these available that do everything from transform materials to feeding or treating your colonists.
   * A wishing well is formed by surrounding a 2x2 pool of water with Mixed Stone.
   * Wishes are performed by throwing in a Trade Coin into this pool along with a companion item that signifies what Wish is being performed.
   * See the JEI for a list of all supported wishes.
 ## [New Jobs](https://github.com/armele/mctradepost-retro/wiki/New-Jobs)
-  * The Stewmelier takes excess crop products and turns them into a delicious stew that helps supplement your food supply.
+  * The Stewmelier takes excess crop products and turns them into a delicious stew (available in three tiers) that helps supplement your food supply.
   * The Dairyworker is dedicated to milking cows and use that milk to craft dairy-based products on-demand.
 
 # Other Features
