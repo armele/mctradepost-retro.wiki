@@ -1,14 +1,14 @@
 # Tutorial
-The Trade Station enables you to trade with other colonies, if they also have a Train Station, and your stations are connected by rail.
+The Trade Station enables you to trade with other colonies, if they also have a Trade Station, your stations are connected by valid trade paths, and you select them as a desired trade target.
 
 Connected stations (or Outpost) are reflected in your Station Connections tab.
 <p align="center">
-  <a target="_blank" rel="noopener noreferrer" href="https://github.com/user-attachments/assets/c3ce549d-d167-44c0-9398-a96f78de3873">
+  <a target="_blank" rel="noopener noreferrer" href="https://github.com/user-attachments/assets/33854466-09f9-49db-92cc-1cbf7c2bf76a">
     <img
       width="206"
       height="233"
       alt="Station Connections"
-      src="https://github.com/user-attachments/assets/c3ce549d-d167-44c0-9398-a96f78de3873"
+      src="https://github.com/user-attachments/assets/33854466-09f9-49db-92cc-1cbf7c2bf76a"
     />
   </a><br/>
   <em>Click image to enlarge</em>
@@ -43,20 +43,20 @@ In the Exports tab you can choose whether or not to meet another colony's desire
 </p>
 
 # Valid Trade Routes
-Trade Post Stations can connect through any combination of rail, trade road, and navigable water.
+Trade Post Stations can connect through any combination of rail, trade road, navigable water (via connected Trade Docks) or Airship.
 Valid rail blocks are defined by the mctradepost:track block tag, which includes _minecraft:rails_ and Create tracks by default. Valid road blocks are defined by _mctradepost:trade_roads_, which includes Trade Post roads and, when installed, _via_romana:path_block_. Modpack authors can add compatible blocks to these tags.
 
-Use a Trade Interchange wherever a route changes between rail and road. Use a Trade Dock wherever it enters or leaves water. A dock’s ledge must face the water; the water may be beside the dock or one block below it. The land route connects to the opposite side.
+Use a Trade Interchange wherever a route changes between rail and road. Use a Trade Dock wherever it enters or leaves water. 
 
 ## Water Routes
-Water routes require the exporting colony to have completed Maritime Trade research. They follow horizontally connected water with unobstructed space above it. Each dock-to-dock water leg is limited by the _maximumWaterRouteDistance _configuration value: 1,000 blocks by default, configurable up to 10,000. This limit applies to the actual navigable path, not merely the straight-line distance.
+Water routes require the exporting colony to have completed Maritime Trade research. This allows you to place Trade Docks which enable water-based trade paths. 
 
-Longer water routes can be created by placing intermediate Trade Docks, dividing the journey into multiple water legs. Each leg must remain within the configured limit; an intermediate dock does not need a road or rail connection. Route discovery can consider up to 32 docks, selecting first those lying upon the straight-line corridor to the destination.
+A dock’s ledge must face the water; the water may be beside the dock or one block below it. The land route connects to the opposite side. Two Trade Docks that are intended to serve as connected stops on a trade route must be connected by using a Navigation Chart. Right click on the first Trade Dock, then travel to the second Trade Dock and right click on it. This will consume your Navigation Chart, but record the path between the trade docks (assuming a valid one exists).  By default, the path between Trade Docks cannot be more than 1000 blocks.
 
-Water routes are unlocked with the Maritime Trade research.
+Longer water routes can be created by placing intermediate Trade Docks, dividing the journey into multiple water legs. Each leg must remain within the configured limit; an intermediate dock does not need a road or rail connection.
 
 ## Air Routes
-Air routes provide fast, same-dimension trade between colonies without requiring a continuous road, rail, or water connection across the full distance. Both colonies must complete the 3 if by Air research, and each must have a Mooring Bay connected to its Trade Post Station through any valid combination of rail, trade road, and water routes.
+Air routes provide fast, same-dimension trade between colonies without requiring a continuous road, rail, or water connection across the full distance. Both colonies must complete the "3 if by Air" research, and each must have a Mooring Bay connected to its Trade Post Station through any valid combination of rail, trade road, and water routes.
 
 Each Mooring Bay must be inside its colony and have an unobstructed 3×3 area extending to the sky. To authorize a flight, use a blank Route Survey on the departure Mooring Bay and then on a Mooring Bay belonging to the destination colony. Install the completed survey in the departure Bay. Surveys are directional, and each Bay can hold up to five; create and install a separate reverse survey if both colonies will send exports.
 
