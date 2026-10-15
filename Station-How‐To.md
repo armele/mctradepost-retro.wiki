@@ -65,7 +65,7 @@ Air shipments consume Lifting Gas from the departure Mooring Bay. The default co
 Once the local connections, survey, fuel, research, ownership, and sky-clearance requirements are satisfied, the air route is preferred over terrestrial alternatives. Airships travel at 10 times the normal shipment speed by default. The long-distance portion is calculated directly between the colonies.
 
 ## Cross-Dimensional Routes
-Trade routes (via rail only) can pass through the Nether to shorten build distances. Right-click an X-Dim Trade Linker on the Overworld side of a track adjacent to a nether portal to indicate where the track enters the Nether, and on the connecting Nether side track where the route should resume in the nether. Then install that X-Dim Linker into your Trade Station by sneak-clicking on the station hut block.
+Trade routes can pass through the Nether to shorten build distances. Right-click an X-Dim Trade Linker on the Overworld side of a valid trade path block adjacent to a nether portal to indicate where the trade path enters the Nether, and on the connecting Nether side trade path where the route should resume in the nether. Then install that X-Dim Linker into your Trade Station by right-clicking on the station hut block.
 
 # Schematic Details
 If you are creating your own Trade Station schematic, here's what you need to know:
