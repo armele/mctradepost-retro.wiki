@@ -19,15 +19,15 @@ Success of recycling (including whether or not something can be recycled, and ho
 
 There is also research available that can teach them how to strip enchantments from items and save them to enchanted books.
 
-The progress of the recycling (and what will be produced) is available on the "Recycling Progress" tab of the building.
+The progress of the recycling (and what will be produced) is available on the "Recycling Progress" tab of the building, where you can also cancel recycling that is in-progress in case you put something unintended into the queue.
 
 <p align="center">
-  <a target="_blank" rel="noopener noreferrer" href="https://github.com/user-attachments/assets/9075342d-aa93-4837-8584-f1a78e71fe60">
+  <a target="_blank" rel="noopener noreferrer" href="https://github.com/user-attachments/assets/8c08c83d-ed7d-4dc6-9327-fcf45b9d51ed">
     <img
       width="207"
       height="232"
       alt="Recycling Input"
-      src="https://github.com/user-attachments/assets/9075342d-aa93-4837-8584-f1a78e71fe60"
+      src="https://github.com/user-attachments/assets/8c08c83d-ed7d-4dc6-9327-fcf45b9d51ed"
     />
   </a><br/>
   <em>Click image to enlarge</em>
@@ -46,6 +46,11 @@ You can have couriers bring stuff from the warehouse to be recycled by requestin
   </a><br/>
   <em>Click image to enlarge</em>
 </p>
+
+## Settings
+The Recycler can be set to discard things that fail to be recycled. This will destroy those items irretrievably. 
+
+The Recycler can also be set to "scrap" items instead of recycling them. This will turn them into some amount of "scrap" items, which can be used to generate Lifting Gas.
 
 # Datapack Capabilities
 Recycling recipes can be established by datapack by including recipe types of 'mctradepost:deconstruction'.  Any recipes of this type will be used first by the Recycling Center. If none are found, an analysis of recipes is used to derive a deconstruction recipe for the provided item.
