@@ -41,7 +41,7 @@ As visitors start coming to the marketplace and making purchases your current ba
   <em>Click image to enlarge</em>
 </p>
 
-You can check your balance on the economics tab (1). You can withdraw trade coins using the ‡ button (2).  The conversion rate is at the bottom of the tab (3).
+You can check your balance on the economics tab (1). You can withdraw trade coins using the ‡ button (once the building reaches level 2, by default) (2).  The conversion rate is at the bottom of the tab (3).
 
 With research you can unlock and advance the Rare Finds tab, where your shopkeeper offers you deals they have discovered. Further research allows you to sign up for repeated subscriptions of most Rare Finds discoveries.
 
