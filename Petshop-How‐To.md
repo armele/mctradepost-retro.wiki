@@ -5,12 +5,12 @@ The Animal Trainer works at the pet shop, and can raise and train animals to per
 The pet shop can support up to two pets per level. The animal trainer will acquire and raise these pets when provided with the right items - and a small fee.  Use the Training Items tab to see what items (and fee) is required.  The fee will be deducted from the marketplace balance.
 
 <p align="center">
-  <a target="_blank" rel="noopener noreferrer" href="https://github.com/user-attachments/assets/da49d7be-f2b7-4d40-8b63-6f0550f47681">
+  <a target="_blank" rel="noopener noreferrer" href="https://github.com/user-attachments/assets/e0dd1589-b3c3-4478-b3ad-3a77804e631f">
     <img
       width="204"
       height="233"
       alt="Marketplace inventory management box"
-      src="https://github.com/user-attachments/assets/da49d7be-f2b7-4d40-8b63-6f0550f47681"
+      src="https://github.com/user-attachments/assets/e0dd1589-b3c3-4478-b3ad-3a77804e631f"
     />
   </a><br/>
   <em>Click image to enlarge</em>
@@ -44,6 +44,18 @@ This tab also allows you to recall the pet to the animal trainer, or to have the
 
 ## Procuring Livestock
 The Animal Trainer can (after unlocked with research) also procure livestock for you to populate your farms with. The process is similar to that for acquiring pets, in that you provide the right type of material, and must have an economic balance sufficient to support the acquisition.
+
+<p align="center">
+  <a target="_blank" rel="noopener noreferrer" href="https://github.com/user-attachments/assets/558c6166-f58a-43b0-a077-28db4538ab64">
+    <img
+      width="204"
+      height="233"
+      alt="Marketplace inventory management box"
+      src="https://github.com/user-attachments/assets/558c6166-f58a-43b0-a077-28db4538ab64"
+    />
+  </a><br/>
+  <em>Click image to enlarge</em>
+</p>
 
 # Schematic Details
 Pet Shops do not have any special tagging locations, but do require a bit of clear space around the hut block into which the new pets can be raised.
