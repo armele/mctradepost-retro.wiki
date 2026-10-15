@@ -33,7 +33,7 @@ Thanks to Ilariona for the video!
 The details of Wishing Well Rituals can be viewed in the JEI, if you have that installed.
 
 ## Datapack
-Rituals can be configured via datapack via files placed in `src\main\resources\data\mctradepost\rituals`. The most obvious use cases for these would be for slay rituals and transform rituals.  Here are examples:
+Rituals can be configured via datapack via files placed in `data\mctradepost\rituals`. The most obvious use cases for these would be for slay rituals and transform rituals.  Here are examples:
 
 ### Slay
 `
