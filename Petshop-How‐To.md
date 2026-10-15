@@ -1,7 +1,7 @@
 # Tutorial
-The Animal Trainer works at the pet shop, and can raise and train animals to perform a few basic tasks.
+The Animal Trainer works at the pet shop, and can raise and train animals to perform a few basic tasks. They can also obtain livestock.
 
-## Raising an Animal
+## Raising a Pet
 The pet shop can support up to two pets per level. The animal trainer will acquire and raise these pets when provided with the right items - and a small fee.  Use the Training Items tab to see what items (and fee) is required.  The fee will be deducted from the marketplace balance.
 
 <p align="center">
@@ -9,7 +9,7 @@ The pet shop can support up to two pets per level. The animal trainer will acqui
     <img
       width="204"
       height="233"
-      alt="Marketplace inventory management box"
+      alt="Procuring pets"
       src="https://github.com/user-attachments/assets/e0dd1589-b3c3-4478-b3ad-3a77804e631f"
     />
   </a><br/>
@@ -29,12 +29,12 @@ The Dredger and Feeder support specifying a targeted foraging item (unlocked wit
 Shortly after placing a pet working block (it can take a minute or two), they will show up in the Pet Assignment tab, where you can assign pets to work at that location. Multiple pets can work at the same location.
 
 <p align="center">
-  <a target="_blank" rel="noopener noreferrer" href="https://github.com/user-attachments/assets/abc87a64-cb2b-4cb5-a921-ecfa9a55ac42">
+  <a target="_blank" rel="noopener noreferrer" href="https://github.com/user-attachments/assets/d68260bf-8dc3-436c-8ef7-3fc3b87fa585">
     <img
       width="204"
       height="233"
-      alt="Marketplace inventory management box"
-      src="https://github.com/user-attachments/assets/abc87a64-cb2b-4cb5-a921-ecfa9a55ac42"
+      alt="Pet assignment"
+      src="https://github.com/user-attachments/assets/d68260bf-8dc3-436c-8ef7-3fc3b87fa585"
     />
   </a><br/>
   <em>Click image to enlarge</em>
@@ -50,12 +50,15 @@ The Animal Trainer can (after unlocked with research) also procure livestock for
     <img
       width="204"
       height="233"
-      alt="Marketplace inventory management box"
+      alt="Procuring livestock"
       src="https://github.com/user-attachments/assets/558c6166-f58a-43b0-a077-28db4538ab64"
     />
   </a><br/>
   <em>Click image to enlarge</em>
 </p>
+
+## Research
+There is a research line associated with unlocking rarer pets and livestock.
 
 # Schematic Details
 Pet Shops do not have any special tagging locations, but do require a bit of clear space around the hut block into which the new pets can be raised.
