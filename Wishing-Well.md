@@ -27,6 +27,8 @@ Thanks to Ilariona for the video!
 4. Transform Rituals - Converts large quantities of an item into a new Trade Post resource. Examples: End Stone → End Mortar 
 5. Community Rituals - Applies effects to every citizen in the colony. Examples: Wish of Plenty – Fully feeds and heals citizens, grants happiness 
 6. Outpost Ritual - Claims a remote Outpost location for the colony. Example: Outpost Claim Ritual 
+7. Knowledge Ritual - Provides a boost to research in progress
+8. Resurrection - Revives a dead citizen who was successfully buried in the Graveyard using the "Wish You Were Here" wish.
 
 The details of Wishing Well Rituals can be viewed in the JEI, if you have that installed.
 
