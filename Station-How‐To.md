@@ -69,5 +69,5 @@ Trade routes can pass through the Nether to shorten build distances. Right-click
 
 # Schematic Details
 If you are creating your own Trade Station schematic, here's what you need to know:
-* The station needs to be connected by rail to other colonies (or an outpost) to be effective, so include rail within the schematic, connecting to the edge of the schematic.
-* One rail or road position needs to be tagged with the "station_start" tag. This will be the originating location of the track connection validations and trade cart shipments.
+* The station needs to be connected by [a valid trade route](https://github.com/armele/mctradepost-retro/wiki/Station-How%E2%80%90To#valid-trade-routes) to other colonies (or an outpost) to be effective, so include the necessary blocks within the schematic, connecting to the edge of the schematic.
+* One valid trade route position needs to be tagged with the "station_start" tag. This will be the originating location of the trade connection for validations and shipments.
