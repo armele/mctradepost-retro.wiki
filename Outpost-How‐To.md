@@ -14,15 +14,20 @@ Then take that set outpost claim marker and throw it into a [wishing well](https
 
 There are restrictions on placement - the Outpost Claim must be within 800 blocks of your main colony center (usually the Town Hall hut block), and the Outpost itself must be placed within 16 blocks of the Claim Marker (and entirely within the claimed chunks, as usual).
 
+## Placing the Outpost
+When the outpost is placed, the child Builder hut will also be placed at level 0. This will allow you to hire your builder there, and recall them, but still means a long walk home until the level 1 outpost is built and they have a place to sleep.
+
 ## Other Considerations
 The walk out to the Outpost to build it can be a treacherous one. Your builder may need an escort. Once there, you might consider assigning them to a builder's hut at the location as soon as it is available. The more trips made on foot between the main colony and the outpost, the more likely something nis to go wrong, so you might consider helping with the clearing, and using the builder's hammer generously to aid the initial build until you can have a builder assigned at the outpost.
 
 Most supplies can be delivered by train, including food. The scout tries to keep people well fed so they don't try to wander back to the main colony dining hall. There's no hospital out there, though, and other reasons might inspire your outpost residents to head back to the main colony. It's a dangerous assignment.
 
-Unruly children can choose to make the long trek out to the Outpost to visit. (Note: There is a pull request pending with the core MineColonies mod to prevent this, but it is not currently approved, and may never be.)
+Unruly children can choose to make the long trek out to the Outpost to visit.
 
 # Schematic Guidance
 The Outpost is not terribly useful without a Farmer child building since the primary intent is access to crops in other biomes. The recommendation is to include one farm, one builder and two guard towers as children of the Outpost.
+
+Your outpost schematic should include a builder hut as well.
 
 Your outpost worker will live in your outpost - three beds are required (in all levels of the building).
 
